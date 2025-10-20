@@ -1,4 +1,4 @@
-n# Weather AI Advisor
+# Weather AI Advisor
 
 An interactive TUI (Text User Interface) application that combines real-time weather data with AI-powered recommendations. Get weather information for any city and receive personalized advice on clothing, activities, and health tips.
 
